@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Ashok Reddy Kundurru
 
-### Co-Founder · Software Engineer · Full-Stack Developer · AI Builder
+### Co-Founder · Software Engineer · Full-Stack Developer · AI Engineer
 
 **I turn ideas into products, architect backend systems, and build intelligent software that solves real-world problems.**
 
